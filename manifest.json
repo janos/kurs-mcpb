@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.4",
+  "name": "kurs",
+  "version": "0.0.0-dev",
+  "icon": "assets/icon.png",
+  "description": "Serbian Dinar Exchange Rates",
+  "author": {
+    "name": "Janoš Guljaš",
+    "email": "janos@resenje.org",
+    "url": "https://resenje.org"
+  },
+  "license": "BSD-3-Clause",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  }
+}
