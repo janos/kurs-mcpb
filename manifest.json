@@ -1,6 +1,6 @@
 {
   "manifest_version": "0.4",
-  "name": "kurs",
+  "name": "Kurs",
   "version": "0.0.0-dev",
   "icon": "assets/icon.png",
   "description": "Serbian Dinar Exchange Rates",
