@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/index.js --bundle --platform=node --format=esm --define:PACKAGE_VERSION='\"$npm_package_version\"' --outfile=server/index.js"
+    "build": "esbuild src/index.js --bundle --platform=node --format=esm --define:PACKAGE_VERSION='\"$npm_package_version\"' --outfile=dist/server/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0"
+    "@modelcontextprotocol/sdk": "^1.30.0"
   },
   "devDependencies": {
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.28.2"
   }
 }
